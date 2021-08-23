@@ -6,7 +6,11 @@ Le jeu alterne ensuite entre deux phases :
 
 But du jeu : ?? faire tenir son peuple jusqu'à la période actuelle en ayant besoin du minimum de [refondation](refondation)? Ce serait plus logiquement un jeu à succès avec des objectifs variés selon les peuples.
 
-Caractéristiques les plus importantes : 
+# Carac
+
+Toutes les caracs chiffrées sont basées sur une base "0 -> 1.0". 0 signifie un niveau très bas (en général juste l'absence) de la carac et "1.0" signifie le maximum. Techniquement les valeurs peuvent aller sous 0 mais resteront équivalentes à 0 et de même si elles dépassent "1.0".
+
+## Caractéristiques les plus importantes : 
 
  - caracs civilisation : c'est l'influence de chaque civilisation sur le peuple joué. Au début le peuple a en général simplement "1.0" dans sa propre civilisation mais ensuite cela peut changer via des contacts de voisinage, de commerce, d'invasion, de conversion religieuse. Si une civilisation devient dominante dans le peuple il y a changement de civilisation de référence et cela baissera la cohésion.
 
