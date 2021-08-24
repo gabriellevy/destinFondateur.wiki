@@ -1,5 +1,7 @@
 Avant tout le joueur choisit un peuple. Ce peuple est automatiquement installé dans son lieu d'origine historique. Il part avec des caractéristiques correspondant à sa réalité historique. Mais il ne s'agit que d'une petite tribu d'un ensemble historique plus grand. Par exemple un village d'une des tribus celtes ou une des tribus de Rome.
 
+# Cycle de jeu
+
 Le jeu alterne ensuite entre deux phases :
  - [phase fondation](phase-fondation) : durant cette phase on joue le fondateur du peuple et on prépare sa morale, ses lois, son idéologie, essentiellement en répondant aux questions que nous posent les villageois et en prenant des décisions qui auront des effets long terme importants. En suite le fondateur meurt et on passe à l'autre phase : 
  - [phase historique](phase-historique) : durant cette phase le joueur ne peut plus agir mais seulement regarder. Les événements historiques, plus ou moins importants, auront des effets sur le peuple joué selon les choix faits durant la [phase fondation](phase-fondation).
