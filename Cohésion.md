@@ -1,1 +1,14 @@
-à expliquer
+La cohésion est la caractéristique la plus importante du jeu. En effet, voire sa cohésion baisser équivaut à voir son peuple se dissoudre parmi d'autres peuples et, si on atteint 0, on peut dire que sa culture et sa langue si il en avait une ont complètement disparu.
+
+Comme l'essentiel des autres caracs, la cohésion va de 0.0 (disparu) à 1.0(solide).
+
+Elle peut baisser : 
+ * à cause d'une forte influence culturelle étrangère (les européens post 1945 par l'influence états-unienne)
+ * à cause d'une conversion religieuse (les romains avec le christianisme, les berbère avec l'islam...)
+ * à cause d'une invasion (les celtes à cause des romains, puis des germains...)
+
+Elle peut remonter : 
+ * par un renfermement sur soit, en refusant coutumes et lois étrangères (juifs, coptes)
+ * par une très forte influence culturelle (français, russes, italiens)
+ * par une isolation géographique (basques, anglais)
+ * par des grandes occasions de gloire nationale, victoire militaire, construction architecturale
