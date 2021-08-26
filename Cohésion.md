@@ -12,3 +12,7 @@ Elle peut remonter :
  * par une très forte influence culturelle (français, russes, italiens)
  * par une isolation géographique (basques, anglais)
  * par des grandes occasions de gloire nationale, victoire militaire, construction architecturale
+
+# Niveau critique
+
+En théorie une cohésion qui atteint 0 signifie donc la défaite. Dans la pratique je pense qu'une cohésion critique devrait donner naissance à une refondation du peuple. C'est à dire qu'un nouveau fondateur apparaîtrait qui remettrait les lois du peuple "au goût du jour". Ce serait en particulier intéressant dans les naissances des nouvelles civilisations ou quand le peuple est converti à une civilisation.
