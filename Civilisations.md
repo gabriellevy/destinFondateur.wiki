@@ -1,1 +1,22 @@
-à expliquer
+Les civilisations sont des ensembles culturels de nature variées. 
+
+Le peuple joué à une caracs liée à chaque civilisation du jeu et qui va de 0 à 1. Elle correspond au point auquel ce peuple associé à cette civilisation. Le peuple joué est issu à l'origine d'une civilisation et a donc cette civilisation à 1.0 au début du jeu et en général els autres civilisations à 0 mais cela peut évoluer.
+
+Exemple : 
+
+Les celtes du sud de la France (disons avatiques) ont en début de partie 1.0 en civilisation celte et 0 dans toutes les autres. Bientôt leur niveau en civilisation grecque va augmenter car les grecs fvont fonder tout près la ville de Massalia et influence les avatiques via le commerce et l'écriture grecque. Plus tard l'invasion romaine va bouleverser le niveau de civilisation "Romaine" des avatiques qui va monter régulièrement. Ainsi les avatiques, devenus galloromains, auront des valeurs de civilisation suivantes : 
+* celtes : 1.0
+* grecque : 0.1
+* romaine : 0.4
+
+## Liste de civilisation
+* [Celtes](Celtes)
+* [Germains](Germains)
+* [Phéniciens](Phéniciens)
+* [Grecs](Grecs)
+* [Romains](Romains)
+* [Ibères](Ibères)
+* [Égyptiens](Égyptiens)
+* [Hébreus](Hébreus)
+* [Christianisme](Christianisme)
+* [Arabes](Arabes)
