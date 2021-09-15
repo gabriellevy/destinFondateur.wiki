@@ -11,6 +11,14 @@ Les celtes du sud de la France (disons avatiques) ont en début de partie 1.0 en
 
 La civilisation en laquelle le peuple a la plus grande valeur est sa [Civilisation-de-référence](Civilisation-de-référence).
 
+## Échelle des changements de carac civilisation
+
+* +1 est une conversion complète à une civilisation. C'est en général la valeur de départ. A priori aucun événement ne peut causer un tel changement
+* +0.5 est un changement massif cmme une invasion associée à des massacres et remplacements de population
+* +0.3 est une forte conversion. Par exemple l'intégration dans un empire qui obligera à se soumettre à ses lois et sa langue.
+* +0.1 est une forte influence de voisinage. Par exemple adopter leur écriture.
+* +0.04 est une légère influence de voisinage comme du commerce ou des mariages entre peuples de civilisations différentes.
+
 ## Liste de civilisation
 * [Celtes](Celtes)
 * [Germains](Germains)
