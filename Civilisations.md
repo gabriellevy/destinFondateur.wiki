@@ -9,6 +9,8 @@ Les celtes du sud de la France (disons avatiques) ont en début de partie 1.0 en
 * grecque : 0.1
 * romaine : 0.4
 
+La civilisation en laquelle le peuple a la plus grande valeur est sa [Civilisation-de-référence](Civilisation de référence).
+
 ## Liste de civilisation
 * [Celtes](Celtes)
 * [Germains](Germains)
