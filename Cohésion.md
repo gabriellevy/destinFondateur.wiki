@@ -16,3 +16,6 @@ Elle peut remonter :
 # Niveau critique
 
 En théorie une cohésion qui atteint 0 signifie donc la défaite. Dans la pratique je pense qu'une cohésion critique devrait donner naissance à une refondation du peuple. C'est à dire qu'un nouveau fondateur apparaîtrait qui remettrait les lois du peuple "au goût du jour". Ce serait en particulier intéressant dans les naissances des nouvelles civilisations ou quand le peuple est converti à une civilisation.
+
+# ????
+* Doute : pour l'instant la cohésion peut se perdre durant la pahse fondateur et la phase historique : ce serait plus intéressant que la perte se fasse pendant la phase historique, c'est à dire sur de longues périodes, plutôt que sur la courte phase fondateur où en théorie le peuple est uni par son fondateur. => le plus intéressant serait de produire des événements historiques dépendant directement des chox du fondateur qui auraient tendance à  affecter la cohésion. De plus ce sera plus compréhensible pour le joueur.
