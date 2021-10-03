@@ -8,7 +8,7 @@ Le jeu alterne ensuite entre deux phases :
 
 But du jeu : ?? faire tenir son peuple jusqu'à la période actuelle en ayant besoin du minimum de [refondation](refondation)? Ce serait plus logiquement un jeu à succès avec des objectifs variés selon les peuples.
 
-# Carac
+# Caracs
 
 Toutes les caracs chiffrées sont basées sur une base "0 -> 1.0". 0 signifie un niveau très bas (en général juste l'absence) de la carac et "1.0" signifie le maximum. Techniquement les valeurs peuvent aller sous 0 mais resteront équivalentes à 0 et de même si elles dépassent "1.0".
 
