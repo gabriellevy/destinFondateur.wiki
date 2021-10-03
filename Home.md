@@ -7,3 +7,5 @@ Plus qu'un jeu à but, c'est surtout une manière d'explorer les cultures via le
 Jeu utilisant le moteur renpy/ python avec la surcouche Destin.
 
 [Principes](Principes)
+
+[caracs](Principes#caracs)
