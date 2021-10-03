@@ -1,1 +1,1 @@
-à expliquer
+Cette carac est une approximation de la richesse du peuple et ne se cumule pas (on ne peut pas y ajouter/retirer directement des valeurs).
