@@ -18,4 +18,6 @@ Toutes les caracs chiffrées sont basées sur une base "0 -> 1.0". 0 signifie un
 
  - caracs affinité de civilisation : ces caracs évoluent quand on prend des orientation dans l'esprit d'une autre civilisation. Ceci n'a pas d'effet direct et on peut tout a fait être "dans l'esprit" d'une civilisation qu'on n'a jamais rencontré et est de l'autre côté de la terre. Ces caracs sont secondaires et serviront en cas de contact avec une civilisation : la proximité ou pas avec une civilisation causant des contacts plus ou moins facile et une facilité d'assimilation.
 
-- [caracs d'identité de peuple](caracs d'identité de peuple) : ces caracs sont la grande majorité des caracs qui seront modifiées pendant la [phase fondation](phase-fondation). Elles définissent toutes les tendances principales du peuple. Et c'est surtout selon elles que le peuple réagira ensuite aux événements de la [phase histoire](phase-histoire).
+- [caracs d'identité de peuple](Caracs-d'identité-de-peuple) : ces caracs sont la grande majorité des caracs qui seront modifiées pendant la [phase fondation](phase-fondation). Elles définissent toutes les tendances principales du peuple. Et c'est surtout selon elles que le peuple réagira ensuite aux événements de la [phase histoire](phase-histoire).
+
+- carac [Richesse](Richesse)
