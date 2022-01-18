@@ -1,6 +1,6 @@
 Durant cette phase on joue un personnage qu'on appelle le fondateur. Il peut s'agir d'un chef politique, d'un philosophe, d'un prophète... Ce la dépend de l'époque et de al culture du peuple joué. Mais c'est en tout cas un personnage qui a une énorme influence sur les orientations que va prendre son peuple. C'est en quelque sorte le Moïse du peuple joué.
 
-Duranr cette pahse l'important est que le joueur donne les orientations futures de son peuple en répondant à diverses questions et en réagissant à sa manière à divers événements. Ces réponses provoqueront à long terme l'orientation du peuple en particuen modifiant les caracs d'identité de peuple. 
+Durant cette phase l'important est que le joueur donne les orientations futures de son peuple en répondant à diverses questions et en réagissant à sa manière à divers événements. Ces réponses provoqueront à long terme l'orientation du peuple en particulier en modifiant les [caracs d'identité de peuple](Caracs-d'identité-de-peuple). 
 
 Tous les événements ne sont pas forcément déterminants et on peut aussi en profiter pour lui faire vivre des événements typiques de sa culture ou des situations personnelles.
 
