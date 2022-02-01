@@ -9,3 +9,5 @@ Jeu utilisant le moteur renpy/ python avec la surcouche Destin.
 [Principes](Principes)
 
 [caracs](Principes#caracs)
+
+[tutoriaux de création d'évts etc](https://github.com/gabriellevy/destinRenpy/wiki)
